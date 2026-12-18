@@ -1,0 +1,65 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1094 >>
+stream
+BT
+/F1 11 Tf
+50 750 Td
+14 TL
+(Retrieval-Augmented Generation \(RAG\) is a technique that improves large language) Tj
+T*
+(models by grounding their answers in external documents. Instead of relying only on) Tj
+T*
+(what the model memorized during training, a RAG system first retrieves relevant) Tj
+T*
+(passages from a knowledge base, then passes those passages to the model as context) Tj
+T*
+(for generating a response.) Tj
+T*
+() Tj
+T*
+(A typical RAG pipeline has three stages. First, source documents are split into) Tj
+T*
+(chunks and converted into vector embeddings. Second, when a user asks a question, the) Tj
+T*
+(query is embedded and matched against the stored vectors to find the most similar) Tj
+T*
+(chunks. Third, those chunks are inserted into a prompt so the language model can) Tj
+T*
+(answer with evidence from the retrieved text.) Tj
+T*
+() Tj
+T*
+(RAG is widely used for chatbots, internal knowledge search, and question-answering) Tj
+T*
+(over private corpora because it reduces hallucinations and makes answers easier to) Tj
+T*
+(cite and update without retraining the model.) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000001387 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1457
+%%EOF

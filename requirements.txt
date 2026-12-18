@@ -1,0 +1,26 @@
+# LLM / Groq
+groq
+langchain
+langchain-groq
+langchain-community
+langchain-core
+langchain-text-splitters
+
+# Embeddings (Groq has no embedding API — use local or another provider)
+sentence-transformers
+langchain-huggingface
+
+# Vector store
+chromadb
+faiss-cpu
+
+# Document loaders
+pypdf
+python-docx
+unstructured
+
+# Utilities
+python-dotenv
+tiktoken
+numpy
+tqdm
