@@ -5,10 +5,10 @@ from dotenv import load_dotenv
 from langchain_huggingface import HuggingFaceEmbeddings
 
 load_dotenv()
-pdf_path = "document_loaders/data/test.pdf"
+pdf_path = "document_loaders/data/OS.pdf"
 loader = PyPDFLoader(pdf_path)
 docs = loader.load()
-splitter = RecursiveCharacterTextSplitter(chunk_size=100, chunk_overlap=10)
+splitter = RecursiveCharacterTextSplitter(chunk_size=1000, chunk_overlap=100)
 texts = splitter.split_documents(docs)
 embeddings = HuggingFaceEmbeddings(model_name="BAAI/bge-small-en-v1.5")
-vector_store = Chroma.from_documents(documents=texts, embedding=embeddings, persist_directory="chroma_db")
+vector_store = Chroma.from_documents(documents=texts, embedding=embeddings, persist_directory="chroma_db/OS")

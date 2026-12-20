@@ -1,0 +1,80 @@
+# Dual light/dark theme inspired by shadcn, retinted for the OS workbook assistant.
+
+[theme]
+showWidgetBorder = true
+showSidebarBorder = true
+baseRadius = "10px"
+buttonRadius = "10px"
+font = "'Inter':https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+codeFontSize = "0.875rem"
+baseFontSize = 15
+baseFontWeight = 400
+headingFontSizes = ["34px", "28px", "22px", "18px", "16px", "14px"]
+headingFontWeights = [600, 600, 600, 600, 600, 600]
+linkUnderline = false
+paddingTop = "1.25rem"
+paddingBottom = "2rem"
+
+[theme.light]
+primaryColor = "#0F5C6B"
+backgroundColor = "#F4FBFC"
+secondaryBackgroundColor = "#E8F4F6"
+codeBackgroundColor = "#E8F4F6"
+textColor = "#0B1F24"
+linkColor = "#0F5C6B"
+borderColor = "#C5DDE2"
+codeTextColor = "#0B1F24"
+grayColor = "#4B6670"
+blueColor = "#0F5C6B"
+greenColor = "#1F7A4D"
+redColor = "#B42318"
+yellowColor = "#A15C07"
+orangeColor = "#C2410C"
+violetColor = "#6D28D9"
+chartCategoricalColors = ["#0F5C6B", "#1F7A4D", "#C2410C", "#6D28D9", "#B42318", "#4B6670", "#0E7490"]
+dataframeBorderColor = "#C5DDE2"
+dataframeHeaderBackgroundColor = "#E8F4F6"
+
+[theme.dark]
+primaryColor = "#14606F"
+backgroundColor = "#071418"
+secondaryBackgroundColor = "#0B3D47"
+codeBackgroundColor = "#0B3D47"
+textColor = "#E8F4F6"
+linkColor = "#8ED4DE"
+borderColor = "#1E4E58"
+codeTextColor = "#E8F4F6"
+grayColor = "#9BB8BF"
+blueColor = "#8ED4DE"
+greenColor = "#4ADE80"
+redColor = "#F87171"
+yellowColor = "#FACC15"
+orangeColor = "#FB923C"
+violetColor = "#A78BFA"
+chartCategoricalColors = ["#8ED4DE", "#4ADE80", "#FB923C", "#A78BFA", "#F87171", "#9BB8BF", "#67E8F9"]
+dataframeBorderColor = "#1E4E58"
+dataframeHeaderBackgroundColor = "#0B3D47"
+dataframeHeaderTextColor = "#E8F4F6"
+
+[theme.light.sidebar]
+backgroundColor = "#E8F4F6"
+secondaryBackgroundColor = "#D7EEF1"
+codeBackgroundColor = "#D7EEF1"
+textColor = "#0B1F24"
+borderColor = "#C5DDE2"
+primaryColor = "#0F5C6B"
+linkColor = "#0F5C6B"
+dataframeHeaderBackgroundColor = "#D7EEF1"
+dataframeBorderColor = "#C5DDE2"
+
+[theme.dark.sidebar]
+backgroundColor = "#041014"
+secondaryBackgroundColor = "#0B3D47"
+codeBackgroundColor = "#0B3D47"
+textColor = "#E8F4F6"
+borderColor = "#1E4E58"
+primaryColor = "#14606F"
+linkColor = "#8ED4DE"
+dataframeHeaderBackgroundColor = "#0B3D47"
+dataframeBorderColor = "#1E4E58"
